@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Forge Browser app icon — original design (anvil + flame).
+       The four hex values below are placeholders: res/icon.sh samples the
+       rendered PNG icons and substitutes real dark/mid/light/core colors. -->
   <defs>
     <clipPath id="disc"><circle cx="256" cy="256" r="208"/></clipPath>
   </defs>
@@ -7,10 +10,14 @@
       <rect x="-500" y="-500" width="1512" height="1512" fill="#1c1c31"/>
     </g>
     <g id="motif">
-      <ellipse cx="256" cy="256" rx="156" ry="78" fill="none" stroke="#50507a" stroke-width="12" transform="rotate(-30 256 256)"/>
-      <circle cx="256" cy="256" r="94.5" fill="#23233b" stroke="#ffffff" stroke-width="19"/>
-      <circle cx="391" cy="178" r="36" fill="#9393bf"/>
-      <circle cx="121" cy="334" r="36" fill="#9393bf"/>
+      <!-- flame rising from the anvil -->
+      <path d="M256,88 C278,122 296,140 296,172 C296,198 278,214 256,214 C234,214 216,198 216,172 C216,140 234,122 256,88 Z" fill="#50507a"/>
+      <path d="M256,140 C268,158 278,168 278,184 C278,198 268,206 256,206 C244,206 234,198 234,184 C234,168 244,158 256,140 Z" fill="#9393bf"/>
+      <!-- anvil: flat face, horn to the right, narrow waist, flared base -->
+      <polygon points="140,240 330,240 392,252 330,268 284,268 284,300 344,300 344,348 168,348 168,300 228,300 228,268 170,268 140,252"
+        fill="#9393bf" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+      <!-- striking spark on the anvil face -->
+      <path d="M256,252 l7,16 16,7 -16,7 -7,16 -7,-16 -16,-7 16,-7 Z" fill="#1c1c31"/>
     </g>
   </g>
 </svg>
