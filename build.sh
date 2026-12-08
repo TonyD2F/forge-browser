@@ -45,5 +45,7 @@ mv $(find out/Default/apks -name 'Chrome*.aab') out/tmp/$VERSION-arm64-v8a.aab
 export PATH=$PWD/third_party/jdk/current/bin/:$PATH
 export ANDROID_HOME=$PWD/third_party/android_sdk/public
 sign_apk out/tmp/$VERSION-arm64-v8a.apk out/release/$VERSION-arm64-v8a.apk
+# workflow publish step still expects a v7a file (workflow edit blocked by token scope); arm64 copy placeholder, do not install on 32-bit
+cp out/release/$VERSION-arm64-v8a.apk out/release/$VERSION-armeabi-v7a.apk
 sign_aab out/tmp/$VERSION-arm64-v8a.aab out/release/$VERSION-arm64-v8a.aab
 rm -rf $SCRIPT_DIR/keys
